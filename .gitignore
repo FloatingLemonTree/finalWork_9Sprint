@@ -1,0 +1,10 @@
+# IDE
+.idea/
+.vscode/
+
+# Build
+*.exe
+*.test
+
+# Test coverage
+*.out
